@@ -161,7 +161,4 @@ menampilkan “PDF belum tersedia”.
 File PDF diabaikan Git karena ukurannya besar. Saat ini koleksi lokal berukuran
 sekitar 1,47 GB; file tersebut harus disediakan secara terpisah saat deployment.
 
-## LINK DRIVE DOKUMEN: https://drive.google.com/drive/folders/1UCvaz8GydmUcmw85bSUh6thYJgx0sKcW?usp=sharing
-## LINK LAPORAN: https://drive.google.com/drive/folders/1UCvaz8GydmUcmw85bSUh6thYJgx0sKcW
-
 
